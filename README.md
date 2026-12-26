@@ -1,4 +1,7 @@
 # rime_conf
+
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
+
 自用Rime配置, 根据oh-my-rime修改而来
 
 ## 许可
